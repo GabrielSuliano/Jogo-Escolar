@@ -1,60 +1,19 @@
-# Jogo Escolar
+# Escola Sustentável
 
-Jogo educativo em HTML, CSS e JavaScript para ensinar sustentabilidade de forma interativa. O jogador monta uma escola mais ecologica tomando decisoes sobre reciclagem, energia, agua, biodiversidade, transporte, alimentacao e conscientizacao ambiental.
+Jogo em que o jogador toma decisões para montar uma escola mais ecológica. As rodadas abordam água, energia, reciclagem, alimentação e outros temas ambientais.
 
-## Como funciona
+Cada escolha soma pontos. Ao final, o jogo apresenta o resultado, dicas, conquistas e um ranking salvo no próprio navegador.
 
-O jogo apresenta desafios em rodadas. Em cada categoria, o jogador escolhe uma opcao com impacto ambiental diferente e recebe uma pontuacao. No final, o sistema exibe resultado, dicas de melhoria, conquistas e ranking local.
+## Jogar localmente
 
-## Recursos
+Abra `Escola-Sustentável/Jogo-Meio-Ambiente.html` no navegador. Também é possível servir a pasta com Python:
 
-- Entrada com nome e turma do jogador.
-- Sete categorias de sustentabilidade.
-- Temporizador por rodada.
-- Pontuacao total ate 70 pontos.
-- Feedback de acordo com as escolhas.
-- Badges/conquistas por categoria.
-- Ranking salvo no `localStorage` do navegador.
-- Layout visual e responsivo para uso em atividade escolar.
-
-## Stack
-
-- HTML5
-- CSS3
-- JavaScript puro
-- `localStorage` para ranking local
-
-## Estrutura
-
-```text
-.
-└── Escola-Sustentável/
-    ├── Jogo-Meio-Ambiente.html
-    ├── style.css
-    ├── script.js
-    └── favicon.svg
+```bash
+python -m http.server 8000 --bind 127.0.0.1 --directory Escola-Sustentável
 ```
 
-## Como rodar
+Acesse `http://127.0.0.1:8000/Jogo-Meio-Ambiente.html`.
 
-Abra o arquivo abaixo no navegador:
+O projeto usa HTML, CSS e JavaScript, sem instalação de pacotes. A lógica das rodadas e da pontuação fica em `Escola-Sustentável/script.js`.
 
-```text
-Escola-Sustentável/Jogo-Meio-Ambiente.html
-```
-
-Tambem e possivel usar uma extensao como Live Server no VS Code.
-
-## Status
-
-Projeto front-end concluido para atividade escolar, sem necessidade de backend.
-
-## Fluxo e persistência
-
-`Escola-Sustentável/script.js` controla rodadas, opções, temporizador, pontuação e resultado; `style.css` apresenta a estrutura de `Jogo-Meio-Ambiente.html`. O ranking fica no navegador: não há servidor, conta ou ranking global; o visitante pode alterar os dados locais.
-
-Não há dependências npm, build, `.env`, banco ou migrations. Outra opção para executar é servir `Escola-Sustentável` com servidor estático local.
-
-## Testes e evolução
-
-Não há suíte automatizada ou deploy confirmado. Foram inspecionados código/regras, sem atribuir testes funcionais à revisão. Prioridades: pontuação/temporizador, teclado e reinício de partida. Não há licença versionada. Demonstra lógica de interface/educação ambiental, sem backend.
+O ranking é local: não é compartilhado entre dispositivos ou jogadores de outros navegadores.
